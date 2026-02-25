@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("Master version\n");
+    return 0;
+}
